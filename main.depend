@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1777973015 source:c:\users\marwan\onedrive\desktop\project\main\main.cpp
+	<iostream>
+	<string>
+	<algorithm>
+
